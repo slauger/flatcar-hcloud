@@ -1,0 +1,5 @@
+# Tools for local checks; keep in sync with the versions in .github/workflows
+[tools]
+packer = "1.16.3"
+terraform = "1.17.2"
+tflint = "0.66.0"
