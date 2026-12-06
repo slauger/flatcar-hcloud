@@ -8,7 +8,7 @@ permissions:
 
 env:
   # renovate: datasource=github-releases depName=hashicorp/terraform extractVersion=^v(?<version>.*)$
-  TERRAFORM_VERSION: 1.17.2
+  TERRAFORM_VERSION: 1.17.3
   # renovate: datasource=github-releases depName=terraform-linters/tflint
   TFLINT_VERSION: v0.66.0
 
